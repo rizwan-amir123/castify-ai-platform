@@ -1,0 +1,74 @@
+# ==========================================
+# 1. System, IDE, and Local Workspaces
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# ==========================================
+# 2. Node / Backend Dependencies & Build Targets
+# ==========================================
+node_modules/
+jspm_packages/
+dist/
+build/
+out/
+.npm
+.eslintcache
+package-lock.json
+
+# ==========================================
+# 3. Environment Secrets and API Keys (CRITICAL)
+# ==========================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+secrets.json
+
+# ==========================================
+# 4. Local AI Models, Temp Audio, and Master Exports
+# ==========================================
+# Prevents giant multi-gigabyte PyTorch/XTTS checkpoints from being pushed
+.cache/
+models/
+# Ignore generated podcast MP3/WAV outputs and work folders
+backend/output/
+backend/output/temp/
+*.mp3
+*.wav
+*.m4a
+
+# ==========================================
+# 5. Python Virtual Environment (Cloning System)
+# ==========================================
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+
+# ==========================================
+# 6. React Native / Expo Frontend Outputs
+# ==========================================
+frontend/.expo/
+frontend/web-build/
+frontend/ios/
+frontend/android/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
